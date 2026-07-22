@@ -1,0 +1,589 @@
+{
+  "title": "Josh & Sandra — Wedding Planning Timeline",
+  "columns": [
+    "Date",
+    "Day",
+    "Phase",
+    "Task",
+    "Status"
+  ],
+  "updated": "2026-07-20T10:16:10.393Z",
+  "tasks": [
+    {
+      "id": 1,
+      "date": "2026-07-22",
+      "day": "Wednesday",
+      "phase": "Foundation",
+      "task": "Draft guest list",
+      "status": "Not Started"
+    },
+    {
+      "id": 2,
+      "date": "2026-07-25",
+      "day": "Saturday",
+      "phase": "Foundation",
+      "task": "Research & shortlist venues",
+      "status": "Not Started"
+    },
+    {
+      "id": 3,
+      "date": "2026-07-29",
+      "day": "Wednesday",
+      "phase": "Foundation",
+      "task": "Explore wedding themes/styles",
+      "status": "Not Started"
+    },
+    {
+      "id": 4,
+      "date": "2026-08-01",
+      "day": "Saturday",
+      "phase": "Foundation",
+      "task": "Visit venues",
+      "status": "Not Started"
+    },
+    {
+      "id": 5,
+      "date": "2026-08-05",
+      "day": "Wednesday",
+      "phase": "Foundation",
+      "task": "Decide on budget allocation",
+      "status": "Not Started"
+    },
+    {
+      "id": 6,
+      "date": "2026-08-08",
+      "day": "Saturday",
+      "phase": "Foundation",
+      "task": "Scout wedding planners or DIY tools",
+      "status": "Not Started"
+    },
+    {
+      "id": 7,
+      "date": "2026-08-12",
+      "day": "Wednesday",
+      "phase": "Foundation",
+      "task": "Research ceremony/reception flow ideas",
+      "status": "Not Started"
+    },
+    {
+      "id": 8,
+      "date": "2026-08-15",
+      "day": "Saturday",
+      "phase": "Foundation",
+      "task": "Venue revisit or second shortlist",
+      "status": "Not Started"
+    },
+    {
+      "id": 9,
+      "date": "2026-08-19",
+      "day": "Wednesday",
+      "phase": "Foundation",
+      "task": "Draft initial timeline of events",
+      "status": "Not Started"
+    },
+    {
+      "id": 10,
+      "date": "2026-08-22",
+      "day": "Saturday",
+      "phase": "Foundation",
+      "task": "Meet potential planners/coordinators",
+      "status": "Not Started"
+    },
+    {
+      "id": 11,
+      "date": "2026-08-26",
+      "day": "Wednesday",
+      "phase": "Foundation",
+      "task": "Refine guest list (A/B priority)",
+      "status": "Not Started"
+    },
+    {
+      "id": 12,
+      "date": "2026-08-29",
+      "day": "Saturday",
+      "phase": "Foundation",
+      "task": "Venue decision checkpoint",
+      "status": "Not Started"
+    },
+    {
+      "id": 13,
+      "date": "2026-09-02",
+      "day": "Wednesday",
+      "phase": "Foundation",
+      "task": "Budget refinement",
+      "status": "Not Started"
+    },
+    {
+      "id": 14,
+      "date": "2026-09-05",
+      "day": "Saturday",
+      "phase": "Foundation",
+      "task": "Venue booking deadline",
+      "status": "Not Started"
+    },
+    {
+      "id": 15,
+      "date": "2026-09-09",
+      "day": "Wednesday",
+      "phase": "Foundation",
+      "task": "Research caterers",
+      "status": "Not Started"
+    },
+    {
+      "id": 16,
+      "date": "2026-09-12",
+      "day": "Saturday",
+      "phase": "Foundation",
+      "task": "Menu tasting",
+      "status": "Not Started"
+    },
+    {
+      "id": 17,
+      "date": "2026-09-16",
+      "day": "Wednesday",
+      "phase": "Foundation",
+      "task": "Research photographers/videographers",
+      "status": "Not Started"
+    },
+    {
+      "id": 18,
+      "date": "2026-09-19",
+      "day": "Saturday",
+      "phase": "Foundation",
+      "task": "Meet photographers/videographers",
+      "status": "Not Started"
+    },
+    {
+      "id": 19,
+      "date": "2026-09-23",
+      "day": "Wednesday",
+      "phase": "Foundation",
+      "task": "Compare packages",
+      "status": "Not Started"
+    },
+    {
+      "id": 20,
+      "date": "2026-09-26",
+      "day": "Saturday",
+      "phase": "Foundation",
+      "task": "Book photographer/videographer",
+      "status": "Not Started"
+    },
+    {
+      "id": 21,
+      "date": "2026-10-07",
+      "day": "Wednesday",
+      "phase": "Core Bookings",
+      "task": "Research entertainment (band/DJ)",
+      "status": "Not Started"
+    },
+    {
+      "id": 22,
+      "date": "2026-10-10",
+      "day": "Saturday",
+      "phase": "Core Bookings",
+      "task": "Book caterer",
+      "status": "Not Started"
+    },
+    {
+      "id": 23,
+      "date": "2026-10-14",
+      "day": "Wednesday",
+      "phase": "Core Bookings",
+      "task": "Draft ceremony script outline",
+      "status": "Not Started"
+    },
+    {
+      "id": 24,
+      "date": "2026-10-17",
+      "day": "Saturday",
+      "phase": "Core Bookings",
+      "task": "Book entertainment",
+      "status": "Not Started"
+    },
+    {
+      "id": 25,
+      "date": "2026-10-21",
+      "day": "Wednesday",
+      "phase": "Core Bookings",
+      "task": "Research attire options",
+      "status": "Not Started"
+    },
+    {
+      "id": 26,
+      "date": "2026-10-24",
+      "day": "Saturday",
+      "phase": "Core Bookings",
+      "task": "Start dress/suit shopping",
+      "status": "Not Started"
+    },
+    {
+      "id": 27,
+      "date": "2026-10-28",
+      "day": "Wednesday",
+      "phase": "Core Bookings",
+      "task": "Research florists",
+      "status": "Not Started"
+    },
+    {
+      "id": 28,
+      "date": "2026-10-31",
+      "day": "Saturday",
+      "phase": "Core Bookings",
+      "task": "Meet florists",
+      "status": "Not Started"
+    },
+    {
+      "id": 29,
+      "date": "2026-11-04",
+      "day": "Wednesday",
+      "phase": "Core Bookings",
+      "task": "Compare décor packages",
+      "status": "Not Started"
+    },
+    {
+      "id": 30,
+      "date": "2026-11-07",
+      "day": "Saturday",
+      "phase": "Core Bookings",
+      "task": "Book florist",
+      "status": "Not Started"
+    },
+    {
+      "id": 31,
+      "date": "2026-11-11",
+      "day": "Wednesday",
+      "phase": "Core Bookings",
+      "task": "Research invitation designs",
+      "status": "Not Started"
+    },
+    {
+      "id": 32,
+      "date": "2026-11-14",
+      "day": "Saturday",
+      "phase": "Core Bookings",
+      "task": "Order invitations",
+      "status": "Not Started"
+    },
+    {
+      "id": 33,
+      "date": "2026-11-18",
+      "day": "Wednesday",
+      "phase": "Core Bookings",
+      "task": "Research transportation options",
+      "status": "Not Started"
+    },
+    {
+      "id": 34,
+      "date": "2026-11-21",
+      "day": "Saturday",
+      "phase": "Core Bookings",
+      "task": "Book transportation",
+      "status": "Not Started"
+    },
+    {
+      "id": 35,
+      "date": "2026-11-25",
+      "day": "Wednesday",
+      "phase": "Core Bookings",
+      "task": "Research cake designers",
+      "status": "Not Started"
+    },
+    {
+      "id": 36,
+      "date": "2026-11-28",
+      "day": "Saturday",
+      "phase": "Core Bookings",
+      "task": "Cake tasting",
+      "status": "Not Started"
+    },
+    {
+      "id": 37,
+      "date": "2026-12-02",
+      "day": "Wednesday",
+      "phase": "Core Bookings",
+      "task": "Book cake designer",
+      "status": "Not Started"
+    },
+    {
+      "id": 38,
+      "date": "2026-12-05",
+      "day": "Saturday",
+      "phase": "Core Bookings",
+      "task": "Confirm attire orders",
+      "status": "Not Started"
+    },
+    {
+      "id": 39,
+      "date": "2026-12-09",
+      "day": "Wednesday",
+      "phase": "Core Bookings",
+      "task": "Research makeup artists",
+      "status": "Not Started"
+    },
+    {
+      "id": 40,
+      "date": "2026-12-12",
+      "day": "Saturday",
+      "phase": "Core Bookings",
+      "task": "Book makeup artist",
+      "status": "Not Started"
+    },
+    {
+      "id": 41,
+      "date": "2026-12-16",
+      "day": "Wednesday",
+      "phase": "Core Bookings",
+      "task": "Research hair stylists",
+      "status": "Not Started"
+    },
+    {
+      "id": 42,
+      "date": "2026-12-19",
+      "day": "Saturday",
+      "phase": "Core Bookings",
+      "task": "Book hair stylist",
+      "status": "Not Started"
+    },
+    {
+      "id": 43,
+      "date": "2026-12-23",
+      "day": "Wednesday",
+      "phase": "Core Bookings",
+      "task": "Research officiants",
+      "status": "Not Started"
+    },
+    {
+      "id": 44,
+      "date": "2026-12-26",
+      "day": "Saturday",
+      "phase": "Core Bookings",
+      "task": "Confirm officiant",
+      "status": "Not Started"
+    },
+    {
+      "id": 45,
+      "date": "2027-01-06",
+      "day": "Wednesday",
+      "phase": "Details & Design",
+      "task": "Invitation follow-up",
+      "status": "Not Started"
+    },
+    {
+      "id": 46,
+      "date": "2027-01-09",
+      "day": "Saturday",
+      "phase": "Details & Design",
+      "task": "Send invitations",
+      "status": "Not Started"
+    },
+    {
+      "id": 47,
+      "date": "2027-01-13",
+      "day": "Wednesday",
+      "phase": "Details & Design",
+      "task": "Décor finalization",
+      "status": "Not Started"
+    },
+    {
+      "id": 48,
+      "date": "2027-01-16",
+      "day": "Saturday",
+      "phase": "Details & Design",
+      "task": "Meet decorator",
+      "status": "Not Started"
+    },
+    {
+      "id": 49,
+      "date": "2027-01-20",
+      "day": "Wednesday",
+      "phase": "Details & Design",
+      "task": "Playlist draft",
+      "status": "Not Started"
+    },
+    {
+      "id": 50,
+      "date": "2027-01-23",
+      "day": "Saturday",
+      "phase": "Details & Design",
+      "task": "Entertainment check-in",
+      "status": "Not Started"
+    },
+    {
+      "id": 51,
+      "date": "2027-01-27",
+      "day": "Wednesday",
+      "phase": "Details & Design",
+      "task": "Attire fitting #1",
+      "status": "Not Started"
+    },
+    {
+      "id": 52,
+      "date": "2027-01-30",
+      "day": "Saturday",
+      "phase": "Details & Design",
+      "task": "Attire fitting #2",
+      "status": "Not Started"
+    },
+    {
+      "id": 53,
+      "date": "2027-02-03",
+      "day": "Wednesday",
+      "phase": "Details & Design",
+      "task": "Confirm florist details",
+      "status": "Not Started"
+    },
+    {
+      "id": 54,
+      "date": "2027-02-06",
+      "day": "Saturday",
+      "phase": "Details & Design",
+      "task": "Décor rehearsal",
+      "status": "Not Started"
+    },
+    {
+      "id": 55,
+      "date": "2027-02-10",
+      "day": "Wednesday",
+      "phase": "Details & Design",
+      "task": "Confirm transportation",
+      "status": "Not Started"
+    },
+    {
+      "id": 56,
+      "date": "2027-02-13",
+      "day": "Saturday",
+      "phase": "Details & Design",
+      "task": "Cake design finalization",
+      "status": "Not Started"
+    },
+    {
+      "id": 57,
+      "date": "2027-02-17",
+      "day": "Wednesday",
+      "phase": "Details & Design",
+      "task": "Confirm officiant script",
+      "status": "Not Started"
+    },
+    {
+      "id": 58,
+      "date": "2027-02-20",
+      "day": "Saturday",
+      "phase": "Details & Design",
+      "task": "Makeup/hair trial",
+      "status": "Not Started"
+    },
+    {
+      "id": 59,
+      "date": "2027-02-24",
+      "day": "Wednesday",
+      "phase": "Details & Design",
+      "task": "Confirm photographer schedule",
+      "status": "Not Started"
+    },
+    {
+      "id": 60,
+      "date": "2027-02-27",
+      "day": "Saturday",
+      "phase": "Details & Design",
+      "task": "Videographer rehearsal",
+      "status": "Not Started"
+    },
+    {
+      "id": 61,
+      "date": "2027-03-03",
+      "day": "Wednesday",
+      "phase": "Final Touches",
+      "task": "RSVP check",
+      "status": "Not Started"
+    },
+    {
+      "id": 62,
+      "date": "2027-03-06",
+      "day": "Saturday",
+      "phase": "Final Touches",
+      "task": "Seating chart draft",
+      "status": "Not Started"
+    },
+    {
+      "id": 63,
+      "date": "2027-03-10",
+      "day": "Wednesday",
+      "phase": "Final Touches",
+      "task": "Ceremony script finalization",
+      "status": "Not Started"
+    },
+    {
+      "id": 64,
+      "date": "2027-03-13",
+      "day": "Saturday",
+      "phase": "Final Touches",
+      "task": "Rehearsal dinner planning",
+      "status": "Not Started"
+    },
+    {
+      "id": 65,
+      "date": "2027-03-17",
+      "day": "Wednesday",
+      "phase": "Final Touches",
+      "task": "Attire fitting #3",
+      "status": "Not Started"
+    },
+    {
+      "id": 66,
+      "date": "2027-03-20",
+      "day": "Saturday",
+      "phase": "Final Touches",
+      "task": "Décor rehearsal #2",
+      "status": "Not Started"
+    },
+    {
+      "id": 67,
+      "date": "2027-03-24",
+      "day": "Wednesday",
+      "phase": "Final Touches",
+      "task": "Confirm all contracts/payments",
+      "status": "Not Started"
+    },
+    {
+      "id": 68,
+      "date": "2027-03-27",
+      "day": "Saturday",
+      "phase": "Final Touches",
+      "task": "Pack wedding essentials",
+      "status": "Not Started"
+    },
+    {
+      "id": 69,
+      "date": "2027-03-31",
+      "day": "Wednesday",
+      "phase": "Final Touches",
+      "task": "Final RSVP check",
+      "status": "Not Started"
+    },
+    {
+      "id": 70,
+      "date": "2027-04-03",
+      "day": "Saturday",
+      "phase": "Final Touches",
+      "task": "Full rehearsal",
+      "status": "Not Started"
+    },
+    {
+      "id": 71,
+      "date": "2027-04-07",
+      "day": "Wednesday",
+      "phase": "Final Touches",
+      "task": "Emergency kit prep",
+      "status": "Not Started"
+    },
+    {
+      "id": 72,
+      "date": "2027-04-10",
+      "day": "Saturday",
+      "phase": "Final Touches",
+      "task": "Wedding Day 🎉",
+      "status": "Not Started"
+    }
+  ]
+}
